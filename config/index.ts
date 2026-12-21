@@ -39,10 +39,11 @@ export const siteConfig: Metadata = {
       "Portfolio of Shivam Mislankar: projects, experience, skills and certifications.",
     firstName: "Shivam",
     lastName: "Mislankar",
-    images: [{ url: "/bg.png" }],
+    images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "Shivam Mislankar, Associate PMO and Java Fullstack Developer" }],
   },
   twitter: {
     card: "summary_large_image",
+    images: ["/og-image.png"],
     title: "Shivam Mislankar | Associate PMO and Java Fullstack Developer",
     description:
       "Portfolio of Shivam Mislankar: projects, experience, skills and certifications.",
