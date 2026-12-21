@@ -5,6 +5,7 @@ export const navItems = [
   { name: "About", link: "#about" },
   { name: "Projects", link: "#projects" },
   { name: "Experience", link: "#experience" },
+  { name: "Skills", link: "#skills" },
   { name: "Education", link: "#education" },
   { name: "Certificates", link: "#certifications" },
   { name: "Job Simulations", link: "#simulations" },
@@ -114,61 +115,157 @@ export const projects = [
   // },
 ] as const;
 
-export const certifications = [
+export const certifications: Array<{
+  id: number;
+  title: string;
+  org: string;
+  issued?: string;
+  credential_ID?: string;
+  link?: string;
+}> = [
   {
     id: 1,
+    title: "Claude Academy: Building Effective Human-Agent Teams",
+    org: "Anthropic",
+    issued: "Nov 2026",
+    credential_ID: "651336faa7e1cf45ada10847a65f5c2d",
+    link: "https://academy.claude.com/verify/651336faa7e1cf45ada10847a65f5c2d",
+  },
+  {
+    id: 2,
+    title: "Agile Project Management",
+    org: "HP LIFE",
+    issued: "Oct 2024",
+    credential_ID: "c8ccc899-8a01-4cf4-873e-5415ccbeb200",
+    link: "https://www.life-global.org/certificate/c8ccc899-8a01-4cf4-873e-5415ccbeb200",
+  },
+  {
+    id: 3,
+    title: "Web Development Internship",
+    org: "GrapplTech",
+    issued: "Oct 2024",
+  },
+  {
+    id: 4,
     title: "Attendance Hashgraph Developer",
     org: "The Hashgraph Association",
-    credential_ID:"e46e0d48-eff1-4ec6-a549-8ba0455ad6f9",
+    credential_ID: "e46e0d48-eff1-4ec6-a549-8ba0455ad6f9",
     link: "https://certs.hashgraphdev.com/e46e0d48-eff1-4ec6-a549-8ba0455ad6f9.pdf",
   },
-   {
-    id: 2,
-    title: "Prompt Engineering ",
+  {
+    id: 5,
+    title: "Prompt Engineering for Everyone",
     org: "Cognitive Class",
-    credential_ID:"f5c1a3cecb064d909e3f7f1ad6c64ebc",
+    issued: "Sep 2024",
+    credential_ID: "f5c1a3cecb064d909e3f7f1ad6c64ebc",
     link: "https://courses.cognitiveclass.ai/certificates/f5c1a3cecb064d909e3f7f1ad6c64ebc",
   },
-   {
-    id: 3,
-    title: "Agile Project Mangement Certifications",
-    org: "HP LIFE",
-    credential_ID:"c8ccc899-8a01-4cf4-873e-5415ccbeb200",
-    link: "https://www.life-global.org/certificate/c8ccc899-8a01-4cf4-873e-5415ccbeb200",
-  }, {
-    id: 4,
-    title: "UI/UX For Beginners ",
+  {
+    id: 6,
+    title: "UI/UX For Beginners",
     org: "Great Learning",
-    credential_ID:"QDZMLPFL",
+    credential_ID: "QDZMLPFL",
     link: "https://www.mygreatlearning.com/certificate/QDZMLPFL",
+  },
+  {
+    id: 7,
+    title: "Frontend Development (HTML)",
+    org: "Great Learning",
+    issued: "Nov 2022",
   },
 ];
 
-export const simulations = [
+export const simulations: Array<{
+  id: number;
+  company: string;
+  role: string;
+  platform: string;
+  issued: string;
+  link?: string;
+}> = [
   {
     id: 1,
-    company: "J.P. Morgan",
-    role: "Software Engineering Simulation",
+    company: "CBRE",
+    role: "Project Management Job Simulation",
     platform: "Forage",
-    link: "https://forage-uploads-prod.s3.amazonaws.com/completion-certificates/J.P.%20Morgan/R5iK7HMxJGBgaSbvk_J.P.%20Morgan_Zi7g93shjs3TKcqzv_1725189886841_completion_certificate.pdf",
+    issued: "Oct 2026",
   },
   {
     id: 2,
-    company: "Electronic Arts",
-    role: "Software Engineering Job Simulation",
+    company: "Boston Consulting Group (BCG)",
+    role: "GenAI Job Simulation",
     platform: "Forage",
-    link: "https://www.theforage.com/completion-certificates/j43dGscQHtJJ57N54/a77WE3de8qrxWferQ_j43dGscQHtJJ57N54_Zi7g93shjs3TKcqzv_1773746237633_completion_certificate.pdf",
+    issued: "Oct 2026",
   },
   {
     id: 3,
     company: "Hewlett Packard Enterprise",
-    role: " Software Engineering Job Simulation",
+    role: "Software Engineering Job Simulation",
     platform: "Forage",
+    issued: "Mar 2026",
     link: "https://www.theforage.com/completion-certificates/fgHAi6dLhpRsGKyyN/da2T3WZCbMAJD7bNB_fgHAi6dLhpRsGKyyN_Zi7g93shjs3TKcqzv_1773751049067_completion_certificate.pdf",
   },
-
-
+  {
+    id: 4,
+    company: "Electronic Arts",
+    role: "Software Engineering Job Simulation",
+    platform: "Forage",
+    issued: "Mar 2026",
+    link: "https://www.theforage.com/completion-certificates/j43dGscQHtJJ57N54/a77WE3de8qrxWferQ_j43dGscQHtJJ57N54_Zi7g93shjs3TKcqzv_1773746237633_completion_certificate.pdf",
+  },
+  {
+    id: 5,
+    company: "J.P. Morgan",
+    role: "Software Engineering Job Simulation",
+    platform: "Forage",
+    issued: "Sep 2024",
+    link: "https://forage-uploads-prod.s3.amazonaws.com/completion-certificates/J.P.%20Morgan/R5iK7HMxJGBgaSbvk_J.P.%20Morgan_Zi7g93shjs3TKcqzv_1725189886841_completion_certificate.pdf",
+  },
+  {
+    id: 6,
+    company: "Tata Group",
+    role: "Data Visualisation: Empowering Business with Effective Insights",
+    platform: "Forage",
+    issued: "Aug 2024",
+    link: "https://forage-uploads-prod.s3.amazonaws.com/completion-certificates/Tata/MyXvBcppsW2FkNYCX_Tata%20Group_Zi7g93shjs3TKcqzv_1725105439272_completion_certificate.pdf",
+  },
+  {
+    id: 7,
+    company: "Accenture North America",
+    role: "Data Analytics and Visualization Job Simulation",
+    platform: "Forage",
+    issued: "Aug 2024",
+    link: "https://forage-uploads-prod.s3.amazonaws.com/completion-certificates/Accenture%20North%20America/hzmoNKtzvAzXsEqx8_Accenture%20North%20America_Zi7g93shjs3TKcqzv_1725108205812_completion_certificate.pdf",
+  },
 ];
+
+export const skillGroups = [
+  {
+    id: 1,
+    title: "Project management",
+    skills: ["Project Coordination", "Project Governance", "Risk Management", "Stakeholder Management", "Project Status Reporting", "Resource Planning", "SLA Tracking", "Agile", "Scrum", "Kanban", "Jira"],
+  },
+  {
+    id: 2,
+    title: "Backend",
+    skills: ["Java", "Spring Boot", "Hibernate", "REST APIs", "SQL", "Databases", "Docker"],
+  },
+  {
+    id: 3,
+    title: "Frontend",
+    skills: ["React.js", "Next.js", "TypeScript", "Tailwind CSS", "HTML", "Figma", "UI/UX"],
+  },
+  {
+    id: 4,
+    title: "AI and data",
+    skills: ["LangChain", "Prompt Engineering", "Artificial Intelligence", "Python", "Data Analysis", "Data Visualization", "Data Modeling"],
+  },
+  {
+    id: 5,
+    title: "Tools",
+    skills: ["Git", "GitHub", "Jira", "Docker", "Agile Testing"],
+  },
+] as const;
 export const testimonials = [
   {
     quote: `Collaborating with ${links.ownerName} was an absolute pleasure. His professionalism, promptness, and dedication to delivering exceptional results were evident throughout our project. ${links.ownerName}'s enthusiasm for every facet of development truly stands out. If you're seeking to elevate your website and elevate your brand, ${links.ownerName} is the ideal partner.`,

@@ -9,7 +9,7 @@ export const JobSimulations = () => {
       </h1>
 
       <div className="mt-10 flex flex-wrap items-center justify-center gap-x-48 gap-y-48 p-48">
-        {simulations.map(({ id, company, role, platform, link }) => (
+        {simulations.map(({ id, company, role, platform, issued, link }) => (
           <div
             key={id}
            className="
@@ -17,7 +17,7 @@ export const JobSimulations = () => {
   hover:shadow-[0_0_80px_rgba(139,92,246,0.35)]
   transition duration-300"
           >
-            <PinContainer title="View" href={link}>
+            <PinContainer title={link ? "View" : platform} href={link}>
               <div className="flex flex-col justify-between p-5 text-left h-full 
 bg-[#13162d] rounded-2xl border border-white/[0.08]">
 
@@ -31,7 +31,7 @@ bg-[#13162d] rounded-2xl border border-white/[0.08]">
                   </p>
 
                   <p className="mt-2 text-xs text-gray-500">
-                    Platform: {platform}
+                    Platform: {platform} · {issued}
                   </p>
 
                   <p className="mt-1 text-xs text-green-400">
@@ -39,14 +39,16 @@ bg-[#13162d] rounded-2xl border border-white/[0.08]">
                   </p>
                 </div>
 
-                <a
-                  href={link}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="mt-4 text-sm text-purple hover:underline"
-                >
-                  View Details →
-                </a>
+                {link && (
+                  <a
+                    href={link}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="mt-4 text-sm text-purple hover:underline"
+                  >
+                    View Details →
+                  </a>
+                )}
 
               </div>
             </PinContainer>

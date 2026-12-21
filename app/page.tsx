@@ -2,6 +2,7 @@ import { Approach } from "@/components/approach";
 import { Clients } from "@/components/clients";
 import { Education } from "@/components/education";
 import { Experience } from "@/components/experience";
+import { Skills } from "@/components/skills";
 import { Footer } from "@/components/footer";
 import { Grid } from "@/components/grid";
 import { Hero } from "@/components/hero";
@@ -22,6 +23,7 @@ const MainPage = () => {
         <RecentProjects />
       
         <Experience />
+        <Skills />
         <Education />
         <Certifications/>
         <JobSimulations />
