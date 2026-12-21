@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 export const links = {
   sourceCode: "https://github.com/shivammislankar",
   ownerName: "Shivam",
-  ownerEmail: "shivammmislankar@gmail.com",
+  ownerEmail: "shivmislankar2002@gmail.com",
 } as const;
 
 export const siteConfig: Metadata = {

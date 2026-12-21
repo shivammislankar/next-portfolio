@@ -159,6 +159,19 @@ export const BentoGridItem = ({
                   </span>
                 ))}
               </div>
+
+              <div className="flex flex-col gap-3 lg:gap-8">
+                {techStack.stack3.map((item) => (
+                  <span
+                    key={item}
+                    className="rounded-lg bg-[#10132e] px-3 py-2 text-center text-xs opacity-50 lg:px-3 lg:py-4 lg:text-base lg:opacity-100"
+                  >
+                    {item}
+                  </span>
+                ))}
+
+                <span className="rounded-lg bg-[#10132e] px-3 py-4 text-center" />
+              </div>
             </div>
           )}
 

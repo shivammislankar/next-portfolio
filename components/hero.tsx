@@ -3,6 +3,7 @@ import { FaLocationArrow } from "react-icons/fa6";
 
 import { Spotlight } from "@/components/ui/spotlight";
 import { TextGenerateEffect } from "@/components/ui/text-generate-effect";
+import { resumeLink } from "@/data";
 import { MagicButton } from "@/components/ui/magic-button";
 // import { links } from "@/config";
 
@@ -37,17 +38,28 @@ export const Hero = () => {
           />
 
           <p className="mb-4 text-center text-sm md:text-lg md:tracking-wider lg:text-2xl">
-            Hi, I&apos;m Shivam, a Java Fullstack developer based in India.
+            Hi, I&apos;m Shivam, an Associate PMO with a Java fullstack background, based in India.
           </p>
 
-          <Link href="#about" className="md:mt-10">
-            <MagicButton
-              title="Show my work"
-              icon={<FaLocationArrow />}
-              position="right"
-              asChild
-            />
-          </Link>
+          <div className="flex flex-col items-center gap-4 md:mt-10 md:flex-row md:gap-6">
+            <Link href="#about">
+              <MagicButton
+                title="Show my work"
+                icon={<FaLocationArrow />}
+                position="right"
+                asChild
+              />
+            </Link>
+
+            <a href={resumeLink} target="_blank" rel="noopener noreferrer">
+              <MagicButton
+                title="Download resume"
+                icon={<FaLocationArrow />}
+                position="right"
+                asChild
+              />
+            </a>
+          </div>
         </div>
       </div>
     </div>

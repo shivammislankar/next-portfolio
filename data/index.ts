@@ -4,6 +4,8 @@ import { link } from "fs";
 export const navItems = [
   { name: "About", link: "#about" },
   { name: "Projects", link: "#projects" },
+  { name: "Experience", link: "#experience" },
+  { name: "Education", link: "#education" },
   { name: "Certificates", link: "#certifications" },
   { name: "Job Simulations", link: "#simulations" },
   { name: "Contact", link: "#contact" },
@@ -53,7 +55,7 @@ export const gridItems = [
 
   {
     id: 5,
-    title: "Currently building a app for runners to track their runs and share with friends.",
+    title: "Currently an Associate PMO at Anunta Tech, coordinating 12+ Omnissa Horizon and Workspace ONE projects.",
     description: "The Inside Scoop",
     className: "md:col-span-3 md:row-span-2",
     imgClassName: "absolute right-0 bottom-0 md:w-96 w-60",
@@ -76,8 +78,8 @@ export const gridItems = [
 export const projects = [
   {
     id: 1,
-    title: "AI-Council: multiagent AI system for collaborative problem-solving",
-    des: "A collaborative design tool with real-time collaboration, vector editing, and a responsive UI.",
+    title: "Veritas: multi-agent AI council for complex questions",
+    des: "A Spring Boot and LangChain4j system where expert AI personas (Analyst, Strategist, Critic, Optimizer, Synthesizer) work together on one answer, with JWT and Firebase auth and rate limits.",
     img: "/p1.png",
     iconLists: ["/re.svg", "/Hibernate.svg", "/ts.svg", "/j.svg", "/sp.svg"],
     link: "https://github.com/shivammislankar/aicouncil-backend",
@@ -85,8 +87,8 @@ export const projects = [
   },
   {
     id: 2,
-    title: "Yoom - Video Conferencing App",
-    des: "Simplify your video conferencing experience with Yoom. Seamlessly connect with colleagues and friends.",
+    title: "Auditor: web accessibility checker",
+    des: "A React and Spring Boot app that crawls a website with Playwright, finds accessibility issues on every page, saves each audit and exports a PDF report.",
     img: "/p2.png",
     iconLists: ["/re.svg", "/j.svg", "/ts.svg", "/sp.svg", "/Hibernate.svg"],
     link: "https://github.com/shivammislankar/auditor",
@@ -231,6 +233,13 @@ export const companies = [
 export const workExperience = [
   {
     id: 1,
+    title: "Associate PMO, Anunta Tech (April 2026 to present)",
+    desc: "Coordinate 12+ Omnissa Horizon and Workspace ONE projects: milestones, 250+ tickets in Jira, RAID logs, status reports and client reviews across 8 internal teams and 5 clients.",
+    className: "md:col-span-2",
+    thumbnail: "/exp2.svg",
+  },
+  {
+    id: 2,
     title: "Frontend Engineer Intern",
     desc: "Assisted in the development of a web-based platform using React.js, enhancing interactivity.",
     className: "md:col-span-2",
@@ -256,4 +265,17 @@ export const socialMedia = [
 export const techStack = {
   stack1: ["React.js", "Next.js", "JavaScript"],
   stack2: ["Java", "Spring Boot", "Hibernate"],
+  stack3: ["Jira", "Agile", "Stakeholders"],
 } as const;
+
+export const education = [
+  {
+    id: 1,
+    degree: "B.E. in Computer Science",
+    school: "Jain College of Engineering and Research, Belagavi",
+    years: "2021 to 2025",
+    detail: "CGPA 7.40",
+  },
+] as const;
+
+export const resumeLink = "/Shivam_Mislankar_Resume.pdf";
