@@ -8,21 +8,17 @@ export const Certifications = () => {
         My <span className="text-purple">Certifications</span>
       </h1>
 
-      <div className="mt-10 flex flex-wrap items-center justify-center gap-x-48 gap-y-48 p-48">
+      <div className="mt-10 grid w-full grid-cols-1 justify-items-center gap-x-8 gap-y-4 md:grid-cols-2 lg:grid-cols-3">
         {certifications.map(({ id, title, org, issued, credential_ID, link }) => (
           <div
             key={id}
-           className="flex h-[10rem] w-[10vw] items-center justify-center sm:w-[400px]shadow-[0_0_50px_rgba(139,92,246,0.2)]
-  hover:shadow-[0_0_80px_rgba(139,92,246,0.35)]
-  transition duration-300"
+           className="flex h-[24rem] w-full items-center justify-center"
           >
             <PinContainer title={link ? "Verify" : org} href={link}>
-              <div className="flex flex-col justify-between p-5 text-left h-full 
-bg-[#13162d] rounded-2xl border border-white/[0.08]
-           ">
+              <div className="flex h-[17rem] w-[17rem] flex-col justify-between rounded-2xl border border-white/[0.08] bg-[#13162d] p-5 text-left sm:w-[19rem]">
 
                 <div>
-                  <h1 className="text-lg font-bold md:text-xl">
+                  <h1 className="line-clamp-3 text-lg font-bold">
                     {title}
                   </h1>
 
