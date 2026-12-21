@@ -38,7 +38,7 @@ export const Hero = () => {
           />
 
           <p className="mb-4 text-center text-sm md:text-lg md:tracking-wider lg:text-2xl">
-            Hi, I&apos;m Shivam, an Associate PMO with a Java fullstack background, based in India.
+            Hi, I&apos;m Shivam Mislankar, an Associate PMO with a Java fullstack background, based in India.
           </p>
 
           <div className="flex flex-col items-center gap-4 md:mt-10 md:flex-row md:gap-6">

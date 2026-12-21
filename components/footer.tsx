@@ -49,12 +49,12 @@ export const Footer = () => {
         <p className="text-sm font-light md:text-base md:font-normal">
           Copyright &copy; {new Date().getFullYear()}{" "}
           <Link
-            href="https://sanidhy.me"
+            href="https://www.linkedin.com/in/shivam-mislankar/"
             target="_blank"
             rel="noreferrer noopener"
             className="text-purple"
           >
-            Shivam
+            Shivam Mislankar
           </Link>{" "}
           {/* <Link href={links.sourceCode} className="underline">
             Source Code
