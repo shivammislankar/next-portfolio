@@ -6,7 +6,7 @@ export const links = {
   ownerEmail: "shivmislankar2002@gmail.com",
 } as const;
 
-export const siteUrl = "https://shivammislankarportfollio.netlify.app";
+export const siteUrl = "https://shivammislankar.dpdns.org";
 
 export const siteConfig: Metadata = {
   metadataBase: new URL(siteUrl),
