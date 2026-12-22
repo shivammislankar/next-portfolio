@@ -48,7 +48,7 @@ const Page = () => (
 
       <section id="work" className="band yellow">
         <h2 className="title">In progress: Anunta Tech</h2>
-        <p className="intro">Associate PMO on the Omnissa Horizon and Workspace ONE Accelerator services, since April 2026.</p>
+        <p className="intro">Delivering Omnissa Horizon and Workspace ONE Accelerator services to clients since April 2026.</p>
         <div className="two results">
           {results.map((r) => (
             <div key={r.title}><p className="figure">{r.figure}</p><h3>{r.title}</h3><p>{r.body}</p></div>

@@ -36,10 +36,12 @@ export const scope = [
 ];
 
 export const duties = [
-  { title: "Risk", body: "RAID logs for every active project, with blockers escalated early enough to protect the milestone." },
-  { title: "Meetings", body: "Weekly project reviews and client status calls, with minutes and action items tracked to closure." },
-  { title: "Dashboards", body: "Jira filters and dashboards for ticket ageing, open against closed, and SLA status." },
-  { title: "Handover", body: "Readiness checklists, kickoff prerequisites and closure documents for client sign-off." },
+  { title: "Horizon VDI", body: "Supported builds across Connection Servers, UAG, instant-clone pools, App Volumes and DEM, and tracked golden image patching." },
+  { title: "Workspace ONE", body: "Coordinated device enrolment, compliance policies and app deployment across Windows and mobile." },
+  { title: "User migration", body: "Planned migration waves to Horizon and Workspace ONE, from readiness checks and cutover to post-migration fixes." },
+  { title: "Issue triage", body: "Sorted L1 and L2 login, profile, Blast and enrolment issues, sent them to the right engineer and recorded root causes." },
+  { title: "Coordination", body: "Tracked milestones, dependencies and RAID logs, ran weekly client reviews and escalated blockers early." },
+  { title: "Jira and handover", body: "Built JQL filters, automation rules and SLA dashboards, and wrote runbooks, SOPs and client handover documents." },
 ];
 
 type Project = { title: string; summary: string; body: string; stack: string; image: string; alt: string; height?: number; link?: string; site?: string };
@@ -85,11 +87,12 @@ export const projects: Project[] = [
 ];
 
 export const skills = [
-  { title: "Project management", list: "Project coordination, governance, risk management, stakeholder management, status reporting, resource planning, SLA tracking, Agile, Scrum, Kanban" },
-  { title: "Backend", list: "Java, Spring Boot, Hibernate, REST APIs, SQL" },
-  { title: "Frontend", list: "React, Next.js, TypeScript, Tailwind CSS, HTML, Figma, UI/UX" },
-  { title: "AI and data", list: "LangChain, prompt engineering, Python, data analysis, data visualisation, data modelling" },
-  { title: "Tools", list: "Jira, Git, GitHub, Docker, Omnissa Horizon, Workspace ONE" },
+  { title: "Horizon and Workspace ONE", list: "Omnissa Horizon, Connection Server, UAG, Instant Clones, App Volumes, DEM, Workspace ONE UEM, golden images, user migration, VDI troubleshooting" },
+  { title: "Backend", list: "Java, Spring Boot, Hibernate, JDBC, Oracle SQL, H2, REST APIs" },
+  { title: "Frontend", list: "React, Next.js, TypeScript, Vite, Tailwind CSS, HTML and CSS, Figma" },
+  { title: "AI and data", list: "LangChain4j, Gemini, Groq, Firebase, prompt engineering, Python, data analysis" },
+  { title: "Tools", list: "Jira, JQL, Git, GitHub, Docker, Render, Vercel, Playwright, Pa11y" },
+  { title: "Project management", list: "Project coordination, RAID tracking, stakeholder management, resource planning, status reporting, Agile" },
 ];
 
 type Entry = { title: string; org: string; date?: string; link?: string };
@@ -106,7 +109,7 @@ export const certificates: Entry[] = [
 
 export const simulations: Entry[] = [
   { title: "Project Management", org: "CBRE", date: "Oct 2026" },
-  { title: "GenAI", org: "Boston Consulting Group", date: "Oct 2026" },
+  { title: "GenAI Financial Chatbot", org: "Boston Consulting Group", date: "Oct 2026" },
   { title: "Software Engineering", org: "Hewlett Packard Enterprise", date: "Mar 2026", link: "https://www.theforage.com/completion-certificates/fgHAi6dLhpRsGKyyN/da2T3WZCbMAJD7bNB_fgHAi6dLhpRsGKyyN_Zi7g93shjs3TKcqzv_1773751049067_completion_certificate.pdf" },
   { title: "Software Engineering", org: "Electronic Arts", date: "Mar 2026", link: "https://www.theforage.com/completion-certificates/j43dGscQHtJJ57N54/a77WE3de8qrxWferQ_j43dGscQHtJJ57N54_Zi7g93shjs3TKcqzv_1773746237633_completion_certificate.pdf" },
   { title: "Software Engineering", org: "J.P. Morgan", date: "Sep 2024", link: "https://forage-uploads-prod.s3.amazonaws.com/completion-certificates/J.P.%20Morgan/R5iK7HMxJGBgaSbvk_J.P.%20Morgan_Zi7g93shjs3TKcqzv_1725189886841_completion_certificate.pdf" },
