@@ -1,18 +1,11 @@
 import type { Metadata, Viewport } from "next";
-import { Inter } from "next/font/google";
 import type { PropsWithChildren } from "react";
 
 import { siteConfig, siteUrl } from "@/config";
 
-import { ThemeProvider } from "./provider";
-
-import "./globals.css";
-
-const inter = Inter({ subsets: ["latin"] });
-
 export const viewport: Viewport = {
-  themeColor: "#000319",
-  colorScheme: "dark",
+  themeColor: "#2440f0",
+  colorScheme: "light",
 };
 
 export const metadata: Metadata = siteConfig;
@@ -38,15 +31,15 @@ const personJsonLd = {
 
 const RootLayout = ({ children }: Readonly<PropsWithChildren>) => {
   return (
-    <html lang="en">
-      <body className={inter.className}>
+    <html lang="en" suppressHydrationWarning>
+      <body>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd) }}
         />
-        <ThemeProvider attribute="class" defaultTheme="dark" forcedTheme="dark">
-          {children}
-        </ThemeProvider>
+        {/* The board only gets its long scroll once script is running. */}
+        <script dangerouslySetInnerHTML={{ __html: 'document.documentElement.classList.add("js")' }} />
+        {children}
       </body>
     </html>
   );
