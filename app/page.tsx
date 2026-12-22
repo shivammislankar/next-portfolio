@@ -5,7 +5,7 @@ import { cards, certificates, duties, projects, results, resumeLink, scope, simu
 import "./base.css";
 import "./board.css";
 
-const tones = ["mint", "pink"];
+const tones = ["mint", "pink", "yellow", "lilac"];
 
 const Page = () => (
   <>
@@ -31,7 +31,7 @@ const Page = () => (
               </div>
             ))}
             {cards.map((c) => (
-              <article key={c.title} className={`card ${c.tone}`} data-card data-date={c.date}>
+              <article key={c.title} className={`card ${c.tone}`} data-card data-date={c.date} data-stays={c.stays ? "" : undefined}>
                 <h2>{c.title}</h2>
                 <p>{c.body}</p>
                 <time>{c.date}</time>
@@ -68,7 +68,7 @@ const Page = () => (
       </section>
 
       <section id="projects" className="band white-band">
-        <h2 className="title">Done: two projects of my own</h2>
+        <h2 className="title">Projects of my own</h2>
         <div className="projects">
           {projects.map((p, i) => (
             <article key={p.title} className={tones[i]}>
@@ -77,7 +77,12 @@ const Page = () => (
                 <p className="summary">{p.summary}</p>
                 <p>{p.body}</p>
                 <p>{p.stack}</p>
-                <a className="button solid" href={p.link} {...out}>{p.title} on GitHub</a>
+                {(p.site || p.link) && (
+                  <p className="actions">
+                    {p.site && <a className="button solid" href={p.site} {...out}>Meet him</a>}
+                    {p.link && <a className={p.site ? "button" : "button solid"} href={p.link} {...out}>{p.site ? "See the code" : `${p.title} on GitHub`}</a>}
+                  </p>
+                )}
               </div>
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img src={p.image} alt={p.alt} width={1400} height={725} loading="lazy" />

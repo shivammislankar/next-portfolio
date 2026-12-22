@@ -10,13 +10,15 @@ export const nav = [
   { name: "Contact", href: "#contact" },
 ];
 
-/* The cards on the opening board, oldest first. The last one stays "In progress". */
+/* The cards on the opening board, oldest first. Cards with `stays` remain "In progress". */
 export const cards = [
   { title: "B.E. Computer Science", body: "Four years at Jain College, Belagavi", date: "2021 to 2025", tone: "white" },
   { title: "Web development internship", body: "Built part of a React platform at GrapplTech", date: "Oct 2024", tone: "mint" },
   { title: "Veritas", body: "Five AI roles that work out one answer", date: "Jan 2026", tone: "white" },
   { title: "Auditor", body: "Crawls a site and finds accessibility problems", date: "Mar 2026", tone: "pink" },
-  { title: "Associate PMO, Anunta Tech", body: "12+ projects, from kickoff to handover", date: "Apr 2026", tone: "yellow" },
+  { title: "Associate PMO, Anunta Tech", body: "12+ projects, from kickoff to handover", date: "Apr 2026", tone: "yellow", stays: true },
+  { title: "Saiyan Desk Pet", body: "A pixel fighter who punches as you type", date: "Oct 2026", tone: "mint" },
+  { title: "ESP32 Pet", body: "A pocket gadget with moods, music and a to-do list", date: "Dec 2026", tone: "lilac", stays: true },
 ];
 
 /* ---------------------------------------------------------------- sections */
@@ -40,7 +42,9 @@ export const duties = [
   { title: "Handover", body: "Readiness checklists, kickoff prerequisites and closure documents for client sign-off." },
 ];
 
-export const projects = [
+type Project = { title: string; summary: string; body: string; stack: string; image: string; alt: string; link?: string; site?: string };
+
+export const projects: Project[] = [
   {
     title: "Veritas",
     summary: "A council of five AI roles for hard questions.",
@@ -58,6 +62,24 @@ export const projects = [
     image: "/auditor.webp",
     alt: "Auditor home page, headed Web Accessibility Simplified",
     link: "https://github.com/shivammislankar/auditor",
+  },
+  {
+    title: "Saiyan Desk Pet",
+    summary: "A tiny pixel fighter who lives on your desktop.",
+    body: "He floats above your windows, throws a punch or kick with every key you press, fires an energy beam on a double tap and keeps your to-do list. He never records what you type. An unofficial fan project with original artwork.",
+    stack: "TypeScript, Electron, Canvas, Web Audio, Vitest",
+    image: "/desk-pet.webp",
+    alt: "Pixel-art fighter in a red headband firing a blue energy beam across a desktop",
+    link: "https://github.com/shivammislankar/saiyan-desk-pet-app",
+    site: "https://shivammislankar.github.io/saiyan-desk-pet-app/",
+  },
+  {
+    title: "ESP32 Pet",
+    summary: "A pocket gadget with a face, still being built.",
+    body: "One knob moves between a live clock, animated moods, a to-do list you edit from your phone, an ID card with a QR code, and the song playing on Spotify. Next is a tidier board and a 3D-printed case.",
+    stack: "ESP32-S3, Arduino C++, OLED screen, rotary encoder, Spotify API",
+    image: "/esp32-pet.webp",
+    alt: "Illustration of a small gadget with two robot eyes on its screen and a knob",
   },
 ];
 
