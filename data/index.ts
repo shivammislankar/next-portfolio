@@ -18,7 +18,7 @@ export const cards = [
   { title: "Auditor", body: "Crawls a site and finds accessibility problems", date: "Mar 2026", tone: "pink" },
   { title: "Associate PMO, Anunta Tech", body: "12+ projects, from kickoff to handover", date: "Apr 2026", tone: "yellow", stays: true },
   { title: "Saiyan Desk Pet", body: "A pixel fighter who punches as you type", date: "Oct 2026", tone: "mint" },
-  { title: "ESP32 Pet", body: "A pocket gadget with moods, music and a to-do list", date: "Dec 2026", tone: "lilac", stays: true },
+  { title: "ESP32 Pet", body: "A pocket gadget with games, music and moods", date: "Dec 2026", tone: "lilac", stays: true },
 ];
 
 /* ---------------------------------------------------------------- sections */
@@ -75,8 +75,8 @@ export const projects: Project[] = [
   },
   {
     title: "ESP32 Pet",
-    summary: "A pocket gadget with a face, still being built.",
-    body: "One knob moves between a live clock, animated moods, a to-do list you edit from your phone, an ID card with a QR code, and the song playing on Spotify. Next is a tidier board and a 3D-printed case.",
+    summary: "A pocket gadget with a face and plenty to do.",
+    body: "One knob runs it all: games, a stopwatch, screensavers, a live clock, animated moods and a to-do list I edit from my phone. It shows what’s playing on Spotify, and the knob controls the music on my phone too. A QR code opens my LinkedIn and profile.",
     stack: "ESP32-S3, Arduino C++, OLED screen, rotary encoder, Spotify API",
     image: "/esp32-pet.webp",
     alt: "Hand-soldered ESP32 board held in one hand, with a surprised robot face on its small screen",
