@@ -42,7 +42,7 @@ export const duties = [
   { title: "Handover", body: "Readiness checklists, kickoff prerequisites and closure documents for client sign-off." },
 ];
 
-type Project = { title: string; summary: string; body: string; stack: string; image: string; alt: string; link?: string; site?: string };
+type Project = { title: string; summary: string; body: string; stack: string; image: string; alt: string; height?: number; link?: string; site?: string };
 
 export const projects: Project[] = [
   {
@@ -79,7 +79,8 @@ export const projects: Project[] = [
     body: "One knob moves between a live clock, animated moods, a to-do list you edit from your phone, an ID card with a QR code, and the song playing on Spotify. Next is a tidier board and a 3D-printed case.",
     stack: "ESP32-S3, Arduino C++, OLED screen, rotary encoder, Spotify API",
     image: "/esp32-pet.webp",
-    alt: "Illustration of a small gadget with two robot eyes on its screen and a knob",
+    alt: "Hand-soldered ESP32 board held in one hand, with a surprised robot face on its small screen",
+    height: 900,
   },
 ];
 

@@ -85,7 +85,7 @@ const Page = () => (
                 )}
               </div>
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={p.image} alt={p.alt} width={1400} height={725} loading="lazy" />
+              <img src={p.image} alt={p.alt} width={1400} height={p.height ?? 725} loading="lazy" />
             </article>
           ))}
         </div>
